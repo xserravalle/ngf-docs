@@ -24,13 +24,6 @@
   - Any additional relevant information goes here.
 
 #### TEAM ANDROMEDA - GGC SOFTWARE DEVELOPMENT II SPRING 2026
-* **YONAS WONDAFRASH**
-1. _Testing Lead_
-2. _Client Liaison_
-
-* **COLLINS EGHAGHE**
-1. _UI/UX Design_
-2. _Documentation
 
 * **PEYTON HOLLAND**
 1. _Project Manager_
